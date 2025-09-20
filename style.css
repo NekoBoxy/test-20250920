@@ -1,0 +1,136 @@
+.noto-sans-tc {
+  font-family: "Noto Sans TC", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img {
+  vertical-align: middle;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.box {
+  width: 100%;
+  display: flex;
+}
+
+.box .data {  
+  margin-top: 32px;
+  margin-left: auto;
+  margin-right: 24px;
+  padding-right: 110px;
+  max-width: 50%;
+}
+
+.box.banner {
+  max-width: 50%;
+}
+
+.box .banner img {
+  width: 100%;
+  max-width: 948px;
+}  
+
+.data .title {
+  display: flex;
+  align-items: center;
+  color: #235744;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 5%;
+
+}
+
+.h2-box {
+  margin-top: 144px;
+}
+
+.h2-box .h2 {
+  color: #235744;
+  font-size: 32px;
+  font-weight: 700px;
+  line-height: 1.2;
+  letter-spacing: 5%;
+}
+
+.h2-box p {
+  margin-top: 8px;
+  color: #757575;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.group-1 {
+  margin-top: 32px;
+}
+
+.data-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.data-item h3 {
+  color: #424D44;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.32px;
+}
+
+.group {
+  margin-top: 24px;
+}
+
+.group-1 .data-left {
+  margin-right: 24px
+}
+/* .input-box  */
+.data-item input {
+  /* outline: none;
+  border: none; */
+  border-radius: 4px;
+  border:1px solid #E0E0E0;
+  height: 45.91px;
+  background-color: #FFFFFF;
+  padding: 8px 16px;
+}
+
+.data-item input::placeholder {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.32px;
+  color: #BDBDBD;
+}
+
+.data-item .agree input {
+  width: 16px;
+  height: 16px;
+}
+
+.line {
+
+}
+
+.register-area {
+
+}
+
+.register-btn {
+  display: flex;
+  align-items: center;
+}
+
+/* .banner {
+  background-image: url("https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/online-test/2025-web-layout/img.png");
+  background-potision
+} */
